@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TicketMatch — FC KOORAWAVE </title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <header class="flex justify-between items-center bg-green-600 text-white p-5">
+        <div>
+            <h1>TicketMatch</h1>
+        </div>
+        <nav class="flex gap-4">
+            <a href="#" class="hover:text-blue-500">Accueil</a>
+            <a href="#" class="hover:text-blue-500">Matchs</a>
+            <a href="#" class="hover:text-blue-500">Mes Réservations</a>
+        </nav>
+    </header>
+
+    <main>
+        <h3 id="totalReserv" class="text-2xl font-bold text-center text-green-600 my-4">0</h3>
+        <section class="max-w-md mx-auto my-6 p-4 bg-white rounded shadow" id="Prochain_match"></section>
+        <section class="max-w-2xl mx-auto my-6 p-4 bg-white rounded shadow">
+            <p class="text-gray-700 text-justify">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sed
+                voluptates ea mollitia maxime
+                exercitationem veritatis laborum ipsam est reprehenderit neque, aperiam totam qui corporis esse saepe
+                doloribus officiis voluptatibus consequuntur?
+            </p>
+        </section>
+
+        <section id="Mes_Reservations"></section>
+    </main>
+
+    <section class="max-w-xl mx-auto p-6">
+        <div id="form_alert" class="hidden">
+
+        </div>
+        <form action="#" id="form">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required class="w-full p-2 border rounded mb-4">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required class="w-full p-2 border rounded mb-4">
+            </div>
+
+            <label for="telephone">Telephone</label>
+            <input type="tel" id="telephone" name="telephone" class="w-full p-2 border rounded mb-4">
+
+            <label for="Match">Match</label>
+            <select name="Match" id="Match" class="w-full p-2 border rounded mb-4">
+                <option value="">Choisir un match</option>
+                <option value="1">FC KOORAWAVE vs Raja Club — 15/03/2025</option>
+                <option value="2">FC KOORAWAVE vs Wydad AC — 22/03/2025</option>
+                <option value="3">FC KOORAWAVE vs AS FAR — 05/04/2025</option>
+            </select>
+
+            <fieldset>
+                <legend>Place:</legend>
+                <label for="virage">Virage</label>
+                <input type="radio" name="place" value="virage" id="virage">
+                <label for="Tribune">Tribune</label>
+                <input type="radio" name="place" value="Tribune" id="Tribune">
+                <label for="pelouse">Pelouse</label>
+                <input type="radio" name="place" value="pelouse" id="pelouse">
+            </fieldset>
+
+            <label for="nomber_tickets">Nombre de tickets</label>
+            <input type="number" min="1" max="10" id="nomber_tickets" name="number"
+                class="w-full p-2 border rounded mb-4">
+
+            <label for="commentaire">commentaire</label>
+            <textarea name="commentaire" id="commentaire" class="w-full p-2 border rounded mb-4"></textarea>
+
+            <label for="check">J'accepte les conditions générales</label>
+            <input type="checkbox" id="check" name="check" class="w-full p-2 border rounded mb-4">
+
+            <button type="submit"
+                class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 cursor-pointer">Réserver mon
+                ticket
+            </button>
+
+        </form>
+    </section>
+    <footer class="bg-gray-900 text-white text-center p-4 mt-6">
+        <p>© 2025 FC KOORAWAVE — Tous droits réservés</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

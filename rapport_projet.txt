@@ -1,0 +1,15 @@
+HTML (27 minutes)  
+Everything is fine, except for things I didn't understand such as fieldset and legend.
+Writing the form took some time.  
+
+CSS (12 minutes)  
+Very easy, everything is fine.  
+
+Tailwind (31 minutes)  
+I researched many properties and how to write them.
+Encountered some syntax issues.  
+
+JavaScript (3 hours 18 minutes)  
+I forgot how to use sort, Array.isArray, and join.  
+Also forgot reduce, faced some syntax issues, and forgot dataset and splice.  
+Everything else is very good.
